@@ -1,7 +1,11 @@
+import { Text } from './components/Text'
+
 function App() {
   return (
     <>
-      <div className="container">Contents</div>
+      <div className="container">
+        <Text />
+      </div>
     </>
   )
 }
