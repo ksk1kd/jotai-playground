@@ -1,6 +1,7 @@
 import { atom, useAtom } from 'jotai'
+import { atomWithStorage } from 'jotai/utils'
 
-const textAtom = atom('Tom')
+const textAtom = atomWithStorage('text', 'Tom')
 const upperCaseAtom = atom((get) => get(textAtom).toUpperCase())
 
 export const Text = () => {
